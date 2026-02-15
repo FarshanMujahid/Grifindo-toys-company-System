@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33627.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Grifindo_toy_company4", "Grifindo_toy_company4\Grifindo_toy_company4.csproj", "{4A40C2E4-AB6D-414A-85DF-BE77D8E4E0CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A40C2E4-AB6D-414A-85DF-BE77D8E4E0CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A40C2E4-AB6D-414A-85DF-BE77D8E4E0CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A40C2E4-AB6D-414A-85DF-BE77D8E4E0CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A40C2E4-AB6D-414A-85DF-BE77D8E4E0CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E346E53-C0DA-4F22-BF87-ED70B4436F5F}
+	EndGlobalSection
+EndGlobal

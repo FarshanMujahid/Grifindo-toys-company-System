@@ -1,0 +1,15 @@
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\bin\Debug\Grifindo_toy_company4.exe.config
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\bin\Debug\Grifindo_toy_company4.exe
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\bin\Debug\Grifindo_toy_company4.pdb
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.csproj.AssemblyReference.cache
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.csproj.SuggestedBindingRedirects.cache
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.Employee.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.Form1.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.Home.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.Properties.Resources.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.salary.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.Setting.resources
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.csproj.GenerateResource.cache
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.csproj.CoreCompileInputs.cache
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.exe
+C:\Users\FARSHAN MUJAHID\source\repos\Grifindo_toy_company4\Grifindo_toy_company4\obj\Debug\Grifindo_toy_company4.pdb
